@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software and the original papers listed in the README."
+type: software
+title: "MGDaPars2"
+authors:
+  - name: "MikeGong1"
+repository-code: "https://github.com/MikeGong1/MGDaPars2"
+commit: "897a1a9d1d913804525d88bffb56a99cd21826ce"
+url: "https://github.com/MikeGong1/MGDaPars2/tree/897a1a9d1d913804525d88bffb56a99cd21826ce"
