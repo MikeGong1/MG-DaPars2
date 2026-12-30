@@ -1,5 +1,10 @@
 cff-version: 1.2.0
-message: "Please cite this software and the original papers listed in the README."
+message: |
+  Please cite this software revision and the original research.
+  Feng et al. TC3A, The Cancer 3′ UTR Atlas. Nucleic Acids Research, 2018.
+  https://doi.org/10.1093/nar/gkx892
+  Li et al. An atlas of alternative polyadenylation quantitative trait loci contributing to complex trait and disease heritability. Nature Genetics, 2021.
+  https://doi.org/10.1038/s41588-021-00864-5
 type: software
 title: "MGDaPars2"
 authors:
