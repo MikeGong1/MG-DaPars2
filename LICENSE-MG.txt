@@ -1,4 +1,4 @@
-Scope for MGDaPars2
+Scope for MG-DaPars2
 
 This license applies only to independently written MG documentation and benchmark commentary. The program remains under GNU GPL v2.
 

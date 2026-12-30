@@ -6,9 +6,9 @@ message: |
   Li et al. An atlas of alternative polyadenylation quantitative trait loci contributing to complex trait and disease heritability. Nature Genetics, 2021.
   https://doi.org/10.1038/s41588-021-00864-5
 type: software
-title: "MGDaPars2"
+title: "MG-DaPars2"
 authors:
   - name: "MikeGong1"
-repository-code: "https://github.com/MikeGong1/MGDaPars2"
-commit: "897a1a9d1d913804525d88bffb56a99cd21826ce"
-url: "https://github.com/MikeGong1/MGDaPars2/tree/897a1a9d1d913804525d88bffb56a99cd21826ce"
+repository-code: "https://github.com/MikeGong1/MG-DaPars2"
+version: "1.0.0"
+url: "https://github.com/MikeGong1/MG-DaPars2/releases/tag/v1.0.0"

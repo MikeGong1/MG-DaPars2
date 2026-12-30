@@ -1,4 +1,4 @@
-# MGDaPars2
+# MG-DaPars2
 
 Add a C++17 multi-sample implementation with bounded scratch storage
 
